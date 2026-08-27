@@ -1,0 +1,112 @@
+services:
+  db_app:
+    image: postgres:16-alpine
+    container_name: ecodelivery_db_app
+    environment:
+      POSTGRES_DB: ${POSTGRES_APP_DB}
+      POSTGRES_USER: ${POSTGRES_APP_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_APP_PASSWORD}
+    ports:
+      - "${POSTGRES_APP_PORT}:5432"
+    volumes:
+      - db_app_data:/var/lib/postgresql/data
+      - ./backend/src/db/init.sql:/docker-entrypoint-initdb.d/001_schema.sql:ro
+      - ./backend/src/db/seed.sql:/docker-entrypoint-initdb.d/002_seed.sql:ro
+      - ./dataset_pedidos_semilla.csv:/seed/dataset_pedidos_semilla.csv:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_APP_USER} -d ${POSTGRES_APP_DB}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  db_airflow:
+    image: postgres:16-alpine
+    container_name: ecodelivery_db_airflow
+    environment:
+      POSTGRES_DB: ${POSTGRES_AIRFLOW_DB}
+      POSTGRES_USER: ${POSTGRES_AIRFLOW_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_AIRFLOW_PASSWORD}
+    ports:
+      - "${POSTGRES_AIRFLOW_PORT}:5432"
+    volumes:
+      - db_airflow_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_AIRFLOW_USER} -d ${POSTGRES_AIRFLOW_DB}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  backend:
+    build: ./backend
+    container_name: ecodelivery_backend
+    environment:
+      PORT: 3000
+      PGHOST: db_app
+      PGPORT: 5432
+      PGUSER: ${POSTGRES_APP_USER}
+      PGPASSWORD: ${POSTGRES_APP_PASSWORD}
+      PGDATABASE: ${POSTGRES_APP_DB}
+    ports:
+      - "${BACKEND_PORT}:3000"
+    depends_on:
+      db_app:
+        condition: service_healthy
+
+  airflow-init:
+    build: ./airflow
+    container_name: ecodelivery_airflow_init
+    depends_on:
+      db_airflow:
+        condition: service_healthy
+    environment: &airflow-common-env
+      AIRFLOW__CORE__EXECUTOR: LocalExecutor
+      AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: postgresql+psycopg2://${POSTGRES_AIRFLOW_USER}:${POSTGRES_AIRFLOW_PASSWORD}@db_airflow:5432/${POSTGRES_AIRFLOW_DB}
+      AIRFLOW__CORE__FERNET_KEY: ${AIRFLOW__CORE__FERNET_KEY}
+      AIRFLOW__WEBSERVER__SECRET_KEY: ${AIRFLOW__WEBSERVER__SECRET_KEY}
+      AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+    entrypoint: /bin/bash
+    command:
+      - -c
+      - |
+        airflow db migrate
+        airflow users create \
+          --username ${AIRFLOW_ADMIN_USER} \
+          --password ${AIRFLOW_ADMIN_PASSWORD} \
+          --firstname ${AIRFLOW_ADMIN_FIRSTNAME} \
+          --lastname ${AIRFLOW_ADMIN_LASTNAME} \
+          --role Admin \
+          --email ${AIRFLOW_ADMIN_EMAIL} || true
+
+  airflow-webserver:
+    build: ./airflow
+    container_name: ecodelivery_airflow_webserver
+    restart: always
+    depends_on:
+      airflow-init:
+        condition: service_completed_successfully
+    environment: *airflow-common-env
+    volumes:
+      - ./airflow/dags:/opt/airflow/dags
+      - ./airflow/logs:/opt/airflow/logs
+      - ./data/output:/opt/airflow/data/output
+    ports:
+      - "${AIRFLOW_WEBSERVER_PORT}:8080"
+    command: webserver
+
+  airflow-scheduler:
+    build: ./airflow
+    container_name: ecodelivery_airflow_scheduler
+    restart: always
+    depends_on:
+      airflow-init:
+        condition: service_completed_successfully
+    environment: *airflow-common-env
+    volumes:
+      - ./airflow/dags:/opt/airflow/dags
+      - ./airflow/logs:/opt/airflow/logs
+      - ./data/output:/opt/airflow/data/output
+    command: scheduler
+
+volumes:
+  db_app_data:
+  db_airflow_data:

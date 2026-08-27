@@ -1,0 +1,34 @@
+# Env
+.env
+
+# Claude Code
+.claude/
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Flutter / Dart
+app_flutter/.dart_tool/
+app_flutter/.flutter-plugin-dependencies
+app_flutter/build/
+app_flutter/.pub-cache/
+app_flutter/.pub/
+app_flutter/*.iml
+app_flutter/android/.gradle/
+app_flutter/android/local.properties
+app_flutter/ios/Pods/
+
+# Airflow
+airflow/logs/
+airflow/plugins/__pycache__/
+**/__pycache__/
+*.pyc
+
+# Data outputs
+data/output/*.csv
+!data/output/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
