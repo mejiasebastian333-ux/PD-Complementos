@@ -1,10 +1,11 @@
 const service = require('./pedidos.service');
-const { validarCrearPedido, validarActualizarEstado } = require('./pedidos.validators');
 const {
   normalizarCrearPedido,
   normalizarActualizarEstado,
   normalizarFiltrosListado,
-} = require('./pedidos.normalizers');
+  validarCrearPedido,
+  validarActualizarEstado,
+} = require('./pedidos.validation');
 
 function idInvalido(id) {
   return !/^\d+$/.test(id);
