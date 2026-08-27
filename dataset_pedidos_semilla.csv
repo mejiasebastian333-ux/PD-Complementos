@@ -1,0 +1,181 @@
+id_pedido,cliente,zona,fecha_creacion,fecha_entrega,estado,repartidor,metodo_pago,monto
+1,Alejandro Martinez,Norte,2026-08-19 11:14:00,2026-08-19 11:42:00,entregado,Jorge Salazar,app,52300
+2,Alejandro Ruiz,Occidente,2026-08-25 11:14:00,2026-08-25 12:40:00,entregado,Carlos Pena,efectivo,21000
+3,Samuel Ruiz,Occidente,2026-08-02 21:00:00,,pendiente,,tarjeta,57700
+4,David Vargas,Centro,2026-08-03 13:06:00,2026-08-03 14:09:00,entregado,Laura Nino,app,14300
+5,Valentina Rojas,Centro,2026-08-04 15:34:00,,en_camino,Laura Nino,tarjeta,32800
+6,Andres Torres,Chapinero,2026-08-16 17:12:00,,cancelado,,efectivo,11000
+7,Samuel Vargas,Sur,2026-08-15 12:29:00,,cancelado,,tarjeta,31900
+8,Felipe Gonzalez,Sur,2026-08-05 18:41:00,,pendiente,,app,12700
+9,Santiago Sanchez,Sur,2026-08-15 12:59:00,2026-08-15 13:55:00,entregado,Paula Rincon,efectivo,58400
+10,Sebastian Castro,Centro,2026-08-25 11:58:00,2026-08-25 12:40:00,entregado,Diana Cortes,app,51000
+11,Luisa Castro,Occidente,2026-08-23 11:47:00,2026-08-23 13:16:00,entregado,Andres Beltran,tarjeta,36100
+12,Isabella Gonzalez,Sur,2026-08-23 16:31:00,,cancelado,Carlos Pena,app,15200
+13,Gabriela Ramirez,Occidente,2026-08-15 14:38:00,,pendiente,,app,38700
+14,Mariana Diaz,Norte,2026-08-24 18:56:00,,pendiente,,efectivo,43200
+15,Samuel Suarez,Centro,2026-08-13 08:46:00,2026-08-13 10:05:00,entregado,Andres Beltran,efectivo,57900
+16,Samuel Rojas,Centro,2026-08-11 17:12:00,,en_camino,Jorge Salazar,app,32500
+17,Juan Sanchez,Norte,2026-08-12 08:07:00,,pendiente,,efectivo,31800
+18,Alejandro Lopez,Sur,2026-08-25 09:46:00,,cancelado,Laura Nino,efectivo,57800
+19,Sofia Rojas,Occidente,2026-08-22 12:33:00,,cancelado,,app,35700
+20,Gabriela Alvarez,Sur,2026-08-15 18:41:00,,en_camino,Diana Cortes,efectivo,36700
+21,Camila Martinez,Sur,2026-08-17 08:37:00,2026-08-17 10:07:00,entregado,Paula Rincon,app,22400
+22,Mariana Romero,Norte,2026-08-26 21:21:00,2026-08-26 22:41:00,entregado,Laura Nino,efectivo,23600
+23,Sofia Hernandez,Chapinero,2026-08-09 17:30:00,2026-08-09 18:45:00,entregado,Paula Rincon,efectivo,34700
+24,Daniela Diaz,Occidente,2026-08-14 15:55:00,2026-08-14 16:22:00,entregado,Carlos Pena,efectivo,12000
+25,Valeria Sanchez,Sur,2026-08-10 15:08:00,2026-08-10 15:46:00,entregado,Miguel Reyes,efectivo,26300
+26,Andres Gonzalez,Occidente,2026-08-10 09:03:00,,en_camino,Carlos Pena,tarjeta,14100
+27,Mariana Alvarez,Occidente,2026-08-15 08:10:00,2026-08-15 08:25:00,entregado,Miguel Reyes,tarjeta,33600
+28,Sebastian Lopez,Occidente,2026-08-04 20:35:00,,pendiente,,efectivo,51400
+29,Santiago Moreno,Centro,2026-08-26 17:47:00,2026-08-26 18:42:00,entregado,Carlos Pena,tarjeta,11700
+30,Samuel Martinez,Chapinero,2026-08-11 10:03:00,,cancelado,,app,13200
+31,Andres Moreno,Norte,2026-08-20 14:07:00,,pendiente,,app,45300
+32,Gabriela Diaz,Norte,2026-08-14 18:37:00,,pendiente,,tarjeta,45000
+33,Isabella Torres,Sur,2026-08-17 11:16:00,,pendiente,,tarjeta,33900
+34,Mateo Martinez,Centro,2026-08-25 08:29:00,,cancelado,,app,44900
+35,Juan Gonzalez,Sur,2026-08-23 13:56:00,2026-08-23 14:42:00,entregado,Laura Nino,tarjeta,32200
+36,Alejandro Torres,Chapinero,2026-08-08 20:41:00,,en_camino,Carlos Pena,app,51800
+37,Alejandro Lopez,Norte,2026-08-23 12:07:00,,cancelado,,tarjeta,56700
+38,Mariana Suarez,Centro,2026-08-05 13:13:00,,pendiente,,tarjeta,53100
+39,Camila Diaz,Centro,2026-08-26 09:40:00,,cancelado,Andres Beltran,efectivo,10900
+40,Mateo Martinez,Centro,2026-08-13 16:45:00,2026-08-13 18:11:00,entregado,Miguel Reyes,app,8600
+41,Santiago Torres,Sur,2026-08-16 17:35:00,2026-08-16 18:45:00,entregado,Jorge Salazar,tarjeta,16400
+42,Alejandro Ruiz,Norte,2026-08-21 18:15:00,,cancelado,,app,31200
+43,Nicolas Gomez,Sur,2026-08-20 21:10:00,,cancelado,,efectivo,19600
+44,Samuel Hernandez,Centro,2026-08-14 20:42:00,,en_camino,Paula Rincon,tarjeta,25500
+45,Juan Sanchez,Norte,2026-08-20 11:52:00,,cancelado,,efectivo,30900
+46,Mariana Vargas,Norte,2026-08-15 13:17:00,,pendiente,,app,12500
+47,Luisa Ramirez,Chapinero,2026-08-10 13:01:00,2026-08-10 13:49:00,entregado,Laura Nino,efectivo,19700
+48,Nicolas Munoz,Norte,2026-08-16 19:50:00,,pendiente,,app,28600
+49,Gabriela Rojas,Norte,2026-08-09 11:16:00,2026-08-09 12:26:00,entregado,Carlos Pena,app,8100
+50,Mateo Torres,Sur,2026-08-25 18:58:00,2026-08-25 19:53:00,entregado,Diana Cortes,app,51500
+51,Alejandro Lopez,Centro,2026-08-17 14:44:00,,pendiente,,efectivo,27400
+52,Felipe Moreno,Occidente,2026-08-15 18:47:00,,pendiente,,tarjeta,19400
+53,Luisa Munoz,Occidente,2026-08-27 12:18:00,2026-08-27 13:28:00,entregado,Paula Rincon,app,59500
+54,Valentina Torres,Centro,2026-08-13 18:13:00,2026-08-13 18:49:00,entregado,Natalia Duque,app,51200
+55,Isabella Gomez,Chapinero,2026-08-03 11:43:00,2026-08-03 12:26:00,entregado,Andres Beltran,efectivo,21000
+56,Luisa Perez,Sur,2026-08-08 21:49:00,,cancelado,Miguel Reyes,app,49300
+57,Nicolas Sanchez,Occidente,2026-08-20 10:41:00,2026-08-20 11:09:00,entregado,Carlos Pena,efectivo,59000
+58,Valeria Suarez,Chapinero,2026-08-10 11:58:00,2026-08-10 13:11:00,entregado,Laura Nino,app,16700
+59,Samuel Romero,Chapinero,2026-08-03 15:39:00,2026-08-03 17:04:00,entregado,Miguel Reyes,tarjeta,37200
+60,Andres Ramirez,Centro,2026-08-07 12:49:00,,en_camino,Natalia Duque,tarjeta,49100
+61,Valentina Lopez,Norte,2026-08-20 12:21:00,,en_camino,Diana Cortes,efectivo,43400
+62,Laura Rojas,Sur,2026-08-23 19:13:00,2026-08-23 20:21:00,entregado,Laura Nino,tarjeta,34700
+63,Sebastian Gomez,Occidente,2026-08-14 14:57:00,2026-08-14 16:25:00,entregado,Carlos Pena,tarjeta,32900
+64,Andres Ramirez,Centro,2026-08-14 16:47:00,,en_camino,Paula Rincon,tarjeta,40000
+65,Isabella Munoz,Occidente,2026-08-17 18:43:00,2026-08-17 19:19:00,entregado,Miguel Reyes,app,38600
+66,Valeria Gonzalez,Norte,2026-08-09 17:42:00,,cancelado,Miguel Reyes,efectivo,16900
+67,Nicolas Ramirez,Centro,2026-08-21 15:20:00,2026-08-21 16:23:00,entregado,Diana Cortes,efectivo,26200
+68,Santiago Gomez,Occidente,2026-08-10 08:22:00,2026-08-10 08:45:00,entregado,Paula Rincon,efectivo,59200
+69,Mateo Moreno,Sur,2026-08-08 10:15:00,,en_camino,Jorge Salazar,efectivo,39000
+70,Felipe Hernandez,Occidente,2026-08-03 13:10:00,,pendiente,,efectivo,47700
+71,Sofia Martinez,Centro,2026-08-27 12:36:00,2026-08-27 13:41:00,entregado,Miguel Reyes,app,54900
+72,Santiago Vargas,Sur,2026-08-03 12:54:00,2026-08-03 14:21:00,entregado,Laura Nino,app,59300
+73,Camila Ruiz,Occidente,2026-08-25 16:41:00,,pendiente,,tarjeta,30400
+74,Samuel Suarez,Norte,2026-08-16 18:57:00,2026-08-16 19:31:00,entregado,Natalia Duque,app,36500
+75,Nicolas Moreno,Centro,2026-08-10 20:30:00,,pendiente,,tarjeta,38500
+76,Felipe Castro,Centro,2026-08-25 12:56:00,,cancelado,Natalia Duque,tarjeta,45300
+77,Laura Ramirez,Norte,2026-08-17 10:31:00,2026-08-17 11:31:00,entregado,Paula Rincon,app,24900
+78,Nicolas Romero,Centro,2026-08-11 11:05:00,,pendiente,,app,23800
+79,Camila Martinez,Sur,2026-08-07 19:31:00,,pendiente,,tarjeta,37400
+80,Gabriela Vargas,Sur,2026-08-20 12:42:00,2026-08-20 13:57:00,entregado,Diana Cortes,tarjeta,44300
+81,Mateo Perez,Chapinero,2026-08-05 15:17:00,2026-08-05 16:04:00,entregado,Andres Beltran,tarjeta,23100
+82,Sebastian Ramirez,Norte,2026-08-03 19:11:00,,en_camino,Paula Rincon,app,22200
+83,Juan Sanchez,Chapinero,2026-08-11 17:18:00,,cancelado,,tarjeta,20700
+84,Alejandro Torres,Sur,2026-08-05 16:08:00,2026-08-05 16:28:00,entregado,Andres Beltran,app,11600
+85,Luisa Torres,Sur,2026-08-03 15:06:00,,pendiente,,tarjeta,8800
+86,Daniela Romero,Occidente,2026-08-22 08:16:00,2026-08-22 08:45:00,entregado,Natalia Duque,efectivo,12300
+87,Juan Martinez,Chapinero,2026-08-26 10:09:00,,pendiente,,efectivo,44900
+88,Felipe Sanchez,Norte,2026-08-14 17:38:00,,pendiente,,app,59800
+89,Felipe Rodriguez,Occidente,2026-08-13 12:55:00,2026-08-13 13:49:00,entregado,Miguel Reyes,app,45300
+90,Andres Gonzalez,Norte,2026-08-21 18:13:00,,cancelado,Laura Nino,app,18300
+91,Andres Torres,Norte,2026-08-14 15:44:00,2026-08-14 16:36:00,entregado,Natalia Duque,app,10100
+92,Luisa Perez,Centro,2026-08-13 09:43:00,,en_camino,Paula Rincon,tarjeta,25300
+93,Santiago Gonzalez,Norte,2026-08-07 10:58:00,2026-08-07 11:31:00,entregado,Andres Beltran,tarjeta,12700
+94,Juan Castro,Chapinero,2026-08-09 12:28:00,,en_camino,Laura Nino,tarjeta,38700
+95,Laura Munoz,Chapinero,2026-08-13 09:38:00,2026-08-13 10:48:00,entregado,Carlos Pena,tarjeta,56100
+96,Santiago Gonzalez,Norte,2026-08-06 21:55:00,2026-08-06 22:44:00,entregado,Carlos Pena,tarjeta,45800
+97,Sebastian Martinez,Chapinero,2026-08-19 10:37:00,,pendiente,,tarjeta,36600
+98,Sebastian Torres,Centro,2026-08-17 18:06:00,2026-08-17 19:03:00,entregado,Jorge Salazar,app,35000
+99,Mariana Diaz,Occidente,2026-08-10 08:29:00,,en_camino,Laura Nino,efectivo,28600
+100,Santiago Perez,Occidente,2026-08-27 18:55:00,,cancelado,,app,35100
+101,Santiago Perez,Centro,2026-08-12 18:28:00,,pendiente,,tarjeta,57800
+102,Felipe Sanchez,Chapinero,2026-08-18 15:56:00,2026-08-18 16:26:00,entregado,Natalia Duque,app,9900
+103,Valeria Hernandez,Sur,2026-08-27 16:26:00,2026-08-27 17:09:00,entregado,Laura Nino,app,15400
+104,Sebastian Sanchez,Sur,2026-08-05 12:32:00,2026-08-05 13:40:00,entregado,Andres Beltran,tarjeta,39600
+105,Nicolas Diaz,Chapinero,2026-08-21 17:32:00,2026-08-21 17:55:00,entregado,Jorge Salazar,app,26100
+106,Valeria Rojas,Centro,2026-08-18 19:19:00,,en_camino,Natalia Duque,tarjeta,17700
+107,Andres Moreno,Centro,2026-08-03 16:24:00,2026-08-03 17:20:00,entregado,Natalia Duque,tarjeta,20400
+108,Daniela Castro,Sur,2026-08-14 08:20:00,,cancelado,,app,54200
+109,Mateo Suarez,Sur,2026-08-26 10:32:00,2026-08-26 10:59:00,entregado,Diana Cortes,tarjeta,36900
+110,Sebastian Ramirez,Norte,2026-08-14 21:41:00,,en_camino,Jorge Salazar,tarjeta,12900
+111,Alejandro Castro,Chapinero,2026-08-07 09:54:00,,pendiente,,tarjeta,29500
+112,Valentina Ruiz,Occidente,2026-08-26 17:04:00,,cancelado,Andres Beltran,efectivo,22900
+113,Santiago Torres,Norte,2026-08-05 12:57:00,2026-08-05 13:17:00,entregado,Carlos Pena,tarjeta,29300
+114,Valentina Munoz,Centro,2026-08-20 16:26:00,2026-08-20 17:02:00,entregado,Jorge Salazar,tarjeta,19500
+115,Valeria Ramirez,Chapinero,2026-08-12 17:09:00,,pendiente,,tarjeta,23200
+116,Alejandro Gonzalez,Centro,2026-08-02 15:57:00,,pendiente,,efectivo,26800
+117,Mariana Alvarez,Occidente,2026-08-09 12:40:00,,cancelado,,tarjeta,53200
+118,Juan Torres,Sur,2026-08-12 09:15:00,,cancelado,Diana Cortes,efectivo,45700
+119,Andres Munoz,Occidente,2026-08-09 21:43:00,2026-08-09 23:01:00,entregado,Carlos Pena,tarjeta,26800
+120,Isabella Hernandez,Sur,2026-08-08 12:43:00,,pendiente,,app,57500
+121,Juan Diaz,Norte,2026-08-13 08:37:00,2026-08-13 09:08:00,entregado,Diana Cortes,app,13900
+122,Mariana Gonzalez,Occidente,2026-08-23 20:34:00,2026-08-23 21:56:00,entregado,Diana Cortes,tarjeta,40900
+123,Valentina Lopez,Occidente,2026-08-18 19:55:00,,cancelado,Laura Nino,efectivo,38700
+124,Mariana Rojas,Occidente,2026-08-02 16:23:00,,cancelado,Miguel Reyes,efectivo,8900
+125,Andres Romero,Occidente,2026-08-04 18:16:00,2026-08-04 19:18:00,entregado,Miguel Reyes,efectivo,15100
+126,Valentina Alvarez,Chapinero,2026-08-10 13:58:00,,cancelado,,app,50400
+127,Juan Romero,Centro,2026-08-24 10:02:00,,pendiente,,efectivo,10400
+128,Alejandro Ruiz,Norte,2026-08-10 10:24:00,2026-08-10 11:26:00,entregado,Natalia Duque,app,51900
+129,Santiago Vargas,Sur,2026-08-07 09:53:00,,cancelado,Miguel Reyes,efectivo,26300
+130,David Rodriguez,Occidente,2026-08-20 21:23:00,2026-08-20 22:25:00,entregado,Laura Nino,tarjeta,43700
+131,Sofia Munoz,Centro,2026-08-24 21:52:00,2026-08-24 22:18:00,entregado,Natalia Duque,efectivo,51400
+132,Alejandro Perez,Norte,2026-08-20 10:50:00,,en_camino,Paula Rincon,app,12500
+133,Felipe Gomez,Sur,2026-08-20 13:49:00,,en_camino,Jorge Salazar,tarjeta,59700
+134,Camila Vargas,Sur,2026-08-10 12:51:00,,cancelado,Carlos Pena,efectivo,16600
+135,Mateo Martinez,Chapinero,2026-08-22 12:03:00,2026-08-22 13:11:00,entregado,Jorge Salazar,tarjeta,42500
+136,Andres Munoz,Occidente,2026-08-11 17:06:00,,en_camino,Natalia Duque,efectivo,41000
+137,Mateo Romero,Chapinero,2026-08-07 08:03:00,2026-08-07 09:09:00,entregado,Natalia Duque,app,35900
+138,Mariana Munoz,Occidente,2026-08-25 13:38:00,2026-08-25 14:01:00,entregado,Jorge Salazar,app,16300
+139,Felipe Ruiz,Chapinero,2026-08-17 14:38:00,2026-08-17 15:51:00,entregado,Andres Beltran,efectivo,41100
+140,Nicolas Alvarez,Norte,2026-08-07 20:35:00,,cancelado,,efectivo,22100
+141,Laura Ramirez,Occidente,2026-08-13 14:26:00,2026-08-13 15:21:00,entregado,Laura Nino,tarjeta,36000
+142,Valentina Ruiz,Sur,2026-08-12 09:05:00,,pendiente,,efectivo,13600
+143,Mateo Ruiz,Centro,2026-08-10 08:37:00,,en_camino,Diana Cortes,tarjeta,51900
+144,Mateo Moreno,Occidente,2026-08-04 08:18:00,,cancelado,,app,31000
+145,David Hernandez,Sur,2026-08-12 11:54:00,2026-08-12 12:53:00,entregado,Laura Nino,tarjeta,44500
+146,Samuel Ramirez,Chapinero,2026-08-14 21:35:00,2026-08-14 22:24:00,entregado,Carlos Pena,app,9900
+147,Daniela Martinez,Centro,2026-08-16 08:11:00,,cancelado,,efectivo,45100
+148,Samuel Vargas,Norte,2026-08-11 11:24:00,2026-08-11 12:37:00,entregado,Miguel Reyes,tarjeta,30300
+149,Samuel Munoz,Centro,2026-08-09 17:05:00,,en_camino,Carlos Pena,efectivo,18200
+150,Sofia Suarez,Norte,2026-08-06 14:31:00,2026-08-06 15:39:00,entregado,Natalia Duque,efectivo,25900
+151,Juan Rodriguez,Centro,2026-08-18 18:43:00,2026-08-18 20:05:00,entregado,Natalia Duque,efectivo,51700
+152,Isabella Ramirez,Occidente,2026-08-26 08:13:00,,cancelado,Paula Rincon,tarjeta,58300
+153,Alejandro Sanchez,Centro,2026-08-12 19:27:00,2026-08-12 19:58:00,entregado,Jorge Salazar,app,32900
+154,Santiago Ruiz,Chapinero,2026-08-02 13:04:00,,en_camino,Miguel Reyes,efectivo,56600
+155,Nicolas Torres,Occidente,2026-08-17 17:27:00,,cancelado,,efectivo,54500
+156,Nicolas Hernandez,Occidente,2026-08-17 10:51:00,2026-08-17 11:52:00,entregado,Natalia Duque,efectivo,13800
+157,Laura Sanchez,Occidente,2026-08-11 09:25:00,,pendiente,,tarjeta,28300
+158,Isabella Sanchez,Sur,2026-08-07 09:33:00,2026-08-07 10:32:00,entregado,Paula Rincon,efectivo,31000
+159,Sebastian Alvarez,Sur,2026-08-22 17:09:00,2026-08-22 17:46:00,entregado,Laura Nino,app,58600
+160,Valeria Martinez,Chapinero,2026-08-09 18:40:00,2026-08-09 19:35:00,entregado,Diana Cortes,tarjeta,17900
+161,David Suarez,Occidente,2026-08-02 12:37:00,,pendiente,,efectivo,11700
+162,Valentina Munoz,Centro,2026-08-26 08:23:00,2026-08-26 08:47:00,entregado,Andres Beltran,app,50200
+163,Sofia Diaz,Chapinero,2026-08-09 16:50:00,2026-08-09 18:02:00,entregado,Carlos Pena,app,45500
+164,Samuel Rodriguez,Occidente,2026-08-26 15:06:00,2026-08-26 15:31:00,entregado,Diana Cortes,efectivo,41100
+165,Daniela Ruiz,Occidente,2026-08-11 16:39:00,,cancelado,Diana Cortes,tarjeta,26500
+166,Alejandro Castro,Chapinero,2026-08-07 18:21:00,2026-08-07 19:18:00,entregado,Laura Nino,tarjeta,14200
+167,Valentina Moreno,Centro,2026-08-06 17:55:00,,en_camino,Jorge Salazar,app,29800
+168,Felipe Martinez,Sur,2026-08-18 18:44:00,,cancelado,,tarjeta,16400
+169,Nicolas Suarez,Chapinero,2026-08-02 13:52:00,2026-08-02 15:14:00,entregado,Jorge Salazar,tarjeta,14100
+170,Isabella Lopez,Norte,2026-08-22 11:21:00,2026-08-22 12:00:00,entregado,Natalia Duque,efectivo,22800
+171,Laura Munoz,Centro,2026-08-24 16:49:00,,en_camino,Carlos Pena,efectivo,51400
+172,Nicolas Vargas,Chapinero,2026-08-22 10:53:00,2026-08-22 12:04:00,entregado,Jorge Salazar,app,10900
+173,Andres Rojas,Sur,2026-08-08 12:48:00,,cancelado,,efectivo,37400
+174,Luisa Alvarez,Centro,2026-08-02 15:57:00,,cancelado,,tarjeta,32100
+175,Felipe Lopez,Centro,2026-08-11 16:26:00,,en_camino,Jorge Salazar,tarjeta,21100
+176,Gabriela Hernandez,Norte,2026-08-16 16:59:00,,pendiente,,tarjeta,14700
+177,Valentina Sanchez,Norte,2026-08-19 15:57:00,,en_camino,Jorge Salazar,tarjeta,36700
+178,Daniela Martinez,Centro,2026-08-14 08:25:00,,cancelado,,tarjeta,23500
+179,Santiago Torres,Sur,2026-08-24 21:45:00,2026-08-24 22:18:00,entregado,Diana Cortes,tarjeta,17000
+180,Camila Ramirez,Sur,2026-08-12 15:39:00,,en_camino,Carlos Pena,efectivo,13200
