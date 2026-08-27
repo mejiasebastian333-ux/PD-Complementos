@@ -36,8 +36,8 @@ REPARTIDORES = [
     "Diana Cortes", "Miguel Reyes", "Natalia Duque",
 ]
 
-CANTIDAD_PEDIDOS = 180
-DIAS_HACIA_ATRAS = 25
+CANTIDAD_PEDIDOS = 400
+DIAS_HACIA_ATRAS = 35
 
 FIELDNAMES = [
     "id_pedido", "cliente", "zona", "fecha_creacion", "fecha_entrega",
