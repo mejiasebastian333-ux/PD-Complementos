@@ -1,6 +1,4 @@
-const ZONAS = ['Norte', 'Sur', 'Centro', 'Occidente', 'Chapinero'];
-const ESTADOS = ['pendiente', 'en_camino', 'entregado', 'cancelado'];
-const METODOS_PAGO = ['efectivo', 'tarjeta', 'app'];
+const { ZONAS, ESTADOS, METODOS_PAGO } = require('./pedidos.constants');
 
 function validarCrearPedido(body) {
   const errores = [];

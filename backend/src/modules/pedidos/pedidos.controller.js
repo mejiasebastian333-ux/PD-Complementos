@@ -1,5 +1,10 @@
 const service = require('./pedidos.service');
 const { validarCrearPedido, validarActualizarEstado } = require('./pedidos.validators');
+const {
+  normalizarCrearPedido,
+  normalizarActualizarEstado,
+  normalizarFiltrosListado,
+} = require('./pedidos.normalizers');
 
 function idInvalido(id) {
   return !/^\d+$/.test(id);
@@ -7,11 +12,12 @@ function idInvalido(id) {
 
 async function crear(req, res, next) {
   try {
-    const errores = validarCrearPedido(req.body);
+    const datos = normalizarCrearPedido(req.body);
+    const errores = validarCrearPedido(datos);
     if (errores.length) {
       return res.status(400).json({ errores });
     }
-    const pedido = await service.crearPedido(req.body);
+    const pedido = await service.crearPedido(datos);
     res.status(201).json(pedido);
   } catch (err) {
     next(err);
@@ -20,7 +26,7 @@ async function crear(req, res, next) {
 
 async function listar(req, res, next) {
   try {
-    const { estado, zona } = req.query;
+    const { estado, zona } = normalizarFiltrosListado(req.query);
     const pedidos = await service.listarPedidos({ estado, zona });
     res.json(pedidos);
   } catch (err) {
@@ -45,11 +51,12 @@ async function actualizarEstado(req, res, next) {
     if (idInvalido(req.params.id)) {
       return res.status(400).json({ error: 'id_pedido debe ser numérico.' });
     }
-    const errores = validarActualizarEstado(req.body);
+    const datos = normalizarActualizarEstado(req.body);
+    const errores = validarActualizarEstado(datos);
     if (errores.length) {
       return res.status(400).json({ errores });
     }
-    const pedido = await service.actualizarEstadoPedido(req.params.id, req.body);
+    const pedido = await service.actualizarEstadoPedido(req.params.id, datos);
     res.json(pedido);
   } catch (err) {
     next(err);
