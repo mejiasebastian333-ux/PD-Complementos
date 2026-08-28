@@ -37,3 +37,7 @@ Thumbs.db
 EcoDelivery.pbip
 EcoDelivery.Report/
 EcoDelivery.SemanticModel/
+
+# Archivos sueltos de referencia/diseño, no forman parte del entregable
+powerbi_tema_ecodelivery.json
+boceto_powerbi_ecodelivery.svg
