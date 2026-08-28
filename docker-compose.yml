@@ -7,7 +7,7 @@ services:
       POSTGRES_USER: ${POSTGRES_APP_USER}
       POSTGRES_PASSWORD: ${POSTGRES_APP_PASSWORD}
     ports:
-      - "${POSTGRES_APP_PORT}:5432"
+      - "127.0.0.1:${POSTGRES_APP_PORT}:5432"
     volumes:
       - db_app_data:/var/lib/postgresql/data
       - ./backend/src/db/init.sql:/docker-entrypoint-initdb.d/001_schema.sql:ro
@@ -27,7 +27,7 @@ services:
       POSTGRES_USER: ${POSTGRES_AIRFLOW_USER}
       POSTGRES_PASSWORD: ${POSTGRES_AIRFLOW_PASSWORD}
     ports:
-      - "${POSTGRES_AIRFLOW_PORT}:5432"
+      - "127.0.0.1:${POSTGRES_AIRFLOW_PORT}:5432"
     volumes:
       - db_airflow_data:/var/lib/postgresql/data
     healthcheck:
@@ -47,7 +47,7 @@ services:
       PGPASSWORD: ${POSTGRES_APP_PASSWORD}
       PGDATABASE: ${POSTGRES_APP_DB}
     ports:
-      - "${BACKEND_PORT}:3000"
+      - "127.0.0.1:${BACKEND_PORT}:3000"
     depends_on:
       db_app:
         condition: service_healthy
@@ -92,7 +92,7 @@ services:
       - ./airflow/logs:/opt/airflow/logs
       - ./data/output:/opt/airflow/data/output
     ports:
-      - "${AIRFLOW_API_PORT}:8080"
+      - "127.0.0.1:${AIRFLOW_API_PORT}:8080"
     command: ["api-server", "--port", "8080"]
 
   airflow-scheduler:
