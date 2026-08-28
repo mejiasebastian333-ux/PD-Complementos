@@ -32,3 +32,8 @@ data/output/*.csv
 # OS
 .DS_Store
 Thumbs.db
+
+# Power BI - proyecto fuente (.pbip), solo se versiona el .pbix compilado
+EcoDelivery.pbip
+EcoDelivery.Report/
+EcoDelivery.SemanticModel/
